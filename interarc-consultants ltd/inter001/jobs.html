@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Current Openings | Inter-Arc Consultants Ltd</title>
+<meta name="description" content="Browse current job openings with our clients in Benin City and Lagos. Apply directly or send your CV to be considered for future roles.">
+<link rel="icon" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark');</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="preloader" id="preloader">
+  <div class="preloader-inner">
+    <img src="images/logo-dark.png" alt="Inter-Arc Consultants Ltd" class="preloader-logo">
+    <div class="preloader-bar"><div class="preloader-fill"></div></div>
+  </div>
+</div>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">
+      <img src="images/logo.png" alt="Inter-Arc Consultants Ltd logo" class="logo-light">
+      <img src="images/logo-dark.png" alt="Inter-Arc Consultants Ltd logo" class="logo-dark">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#services">Services</a></li>
+      <li><a href="jobs.html">Jobs</a></li>
+      <li><a href="index.html#faq">FAQ</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="index.html#contact" class="btn btn-outline">Hire Talent</a>
+      <a href="jobs.html" class="btn btn-primary">Browse Jobs</a>
+    </div>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+      <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+      <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-top">
+    <img src="images/logo-dark.png" alt="Inter-Arc Consultants Ltd" style="height:36px">
+    <button class="close-btn" id="closeMenu" aria-label="Close menu">&times;</button>
+  </div>
+  <a href="index.html#about">About</a>
+  <a href="index.html#services">Services</a>
+  <a href="jobs.html">Jobs</a>
+  <a href="index.html#faq">FAQ</a>
+  <a href="index.html#contact">Contact</a>
+  <div class="mobile-cta">
+    <a href="index.html#contact" class="btn btn-outline">Hire Talent</a>
+    <a href="jobs.html" class="btn btn-primary">Browse Jobs</a>
+  </div>
+</div>
+
+<section id="jobs">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Careers</span>
+      <h2>Current openings.</h2>
+      <p>Roles our clients are hiring for right now. Apply directly, or send your CV to be considered for future openings.</p>
+    </div>
+
+    <div class="jobs-controls reveal">
+      <input type="text" id="jobSearch" placeholder="Search by job title...">
+      <select id="jobLocation">
+        <option value="">All Locations</option>
+        <option value="Benin City">Benin City</option>
+        <option value="Lagos">Lagos</option>
+      </select>
+      <select id="jobType">
+        <option value="">All Types</option>
+        <option value="Full-time">Full-time</option>
+        <option value="Contract">Contract</option>
+      </select>
+    </div>
+
+    <div class="job-list reveal" id="jobList"></div>
+    <p class="job-note">Openings are refreshed regularly. Don't see the right fit? <a href="index.html#contact" style="color:var(--arc-red); font-weight:600;">Send us your CV</a> and we'll reach out when something matches.</p>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <span class="eyebrow" style="justify-content:center;">For Employers</span>
+    <h2>Hiring? Let's find your next great employee.</h2>
+    <p>Tell us what you need and we'll handle the search, screening, and shortlisting so you only meet candidates worth your time.</p>
+    <div class="cta-actions">
+      <a href="index.html#contact" class="btn btn-primary">Start a Conversation</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="images/logo-dark.png" alt="Inter-Arc Consultants Ltd">
+        <p>NCMD-accredited HR and business consulting, serving Nigerian organisations since 1996.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Navigate</h5>
+        <ul>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="jobs.html">Jobs</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:interarcconsultants@gmail.com">interarcconsultants@gmail.com</a></li>
+          <li><a href="tel:+2348036769021">0803 676 9021</a></li>
+          <li><a href="tel:+2349066893806">0906 689 3806</a></li>
+          <li>Benin City  Lagos, Nigeria</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> Inter-Arc Consultants Ltd. All rights reserved.</span>
+      <span>Accredited by the Nigerian Council for Management Development</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+<a href="https://whatsapp.com/channel/0029VbC3FK7Fsn0ggzgtXP2F" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Join WhatsApp Channel">
+  <svg width="36" height="36" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+</body>
+</html>
